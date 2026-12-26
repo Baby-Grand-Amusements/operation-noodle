@@ -15,8 +15,8 @@ for (const scene of ['hq', 'walk', 'station', 'hotel', 'cafe', 'desk', 'final', 
 }
 assert.ok(art.music?.startsWith('data:audio/mpeg;base64,'), 'Missing soundtrack')
 assert.equal(html.split('data:font/woff2;base64,').length - 1, 2, 'Missing fonts')
-for (const name of ['playroom', 'nunito', 'jersey']) {
-  const notice = fs.readFileSync('licenses/' + name + '.txt', 'utf8')
-  assert.ok(html.includes(notice), 'Missing embedded license for ' + name)
+for (const file of ['NOTICE.md', 'LICENSE', 'licenses/playroom.txt', 'licenses/nunito.txt', 'licenses/jersey.txt']) {
+  const notice = fs.readFileSync(file, 'utf8').replaceAll('-->', '-- >')
+  assert.ok(html.includes(file + '\n\n' + notice), 'Missing embedded notice for ' + file)
 }
 console.log('Checked both scripts, embedded artwork, audio, fonts and notices.')

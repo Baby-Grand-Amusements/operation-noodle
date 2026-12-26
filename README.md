@@ -1,6 +1,6 @@
 # Operation Noodle
 
-**[Play in your browser](https://dills122.github.io/operation-noodle/)** · [Deployment status](https://github.com/dills122/operation-noodle/actions/workflows/pages.yml)
+**[Play in your browser](https://dills122.github.io/operation-noodle/)** · [Download for offline play](https://github.com/dills122/operation-noodle/releases/latest/download/operation-noodle.html) · [Deployment status](https://github.com/dills122/operation-noodle/actions/workflows/pages.yml)
 
 Catherine’s secret code name is Agent Noodle. Serena has only told six people.
 
@@ -36,7 +36,11 @@ Tap or click the floor to walk and people to talk. In Budapest, tap a drink or l
 
 Use the speaker menu to switch cases. Progress and volume save locally when browser storage is available. A different browser, device or offline copy has its own save. Audio starts after your first interaction.
 
-## Build and play offline
+## Play offline
+
+Download [operation-noodle.html](https://github.com/dills122/operation-noodle/releases/latest/download/operation-noodle.html) and open it directly in a modern browser. This single file contains all three cases, the artwork, music, fonts and license notices. You can play without installing anything.
+
+## Build from source
 
 Use Node.js 22 and npm. The game needs no API keys or runtime dependencies.
 
@@ -56,4 +60,8 @@ Open **dist/index.html** in a browser. Copy that file anywhere for offline play.
 
 [GitHub Actions](.github/workflows/pages.yml) checks pull requests to `main`. Pushes to `main` and manual runs on that branch also deploy `dist/` to GitHub Pages.
 
-See [notices and credits](NOTICE.md) for the game artwork, soundtrack, Playroom Arcade and font licenses.
+## License and credits
+
+The [MIT license](LICENSE) covers the original game code and the build and check scripts. **Artwork, character designs, screenshots, music, story and dialogue are excluded.** See the [asset notice](NOTICE.md) for details.
+
+[Playroom Arcade](licenses/playroom.txt) retains its own MIT license. [Nunito](licenses/nunito.txt) and [Jersey 10](licenses/jersey.txt) retain their SIL Open Font licenses.

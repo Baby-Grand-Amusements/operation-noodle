@@ -37,9 +37,9 @@ const data = {
   ]
     .map((n) => text('src/' + n + '.js'))
     .join('\n;\n'),
-  lic: ['playroom', 'nunito', 'jersey']
-    .map((n) => text('licenses/' + n + '.txt'))
-    .join('\n')
+  lic: ['NOTICE.md', 'LICENSE', 'licenses/playroom.txt', 'licenses/nunito.txt', 'licenses/jersey.txt']
+    .map((file) => file + '\n\n' + text(file))
+    .join('\n\n')
     .replaceAll('-->', '-- >'),
 }
 fs.mkdirSync('dist', { recursive: true })

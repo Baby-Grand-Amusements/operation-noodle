@@ -1,7 +1,8 @@
 {
   "name": "operation-noodle",
+  "version": "1.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "description": "Three point-and-click spy mysteries for kids starring Catherine and Serena.",
   "repository": "github:dills122/operation-noodle",
   "homepage": "https://dills122.github.io/operation-noodle/",
