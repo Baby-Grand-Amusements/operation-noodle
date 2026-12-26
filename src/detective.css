@@ -1,0 +1,186 @@
+/* A field note on the window keeps the next action in sight. */
+#coach {
+  position: absolute;
+  top: 1.3cqw;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 41cqw;
+  padding: 1.2cqw 1cqw 1.35cqw;
+  text-align: center;
+  background: #fff1c8;
+  color: #231c23;
+  font: 800 2cqw/1.16 Story;
+  border: 0.34cqw solid #2b1c25;
+  border-radius: 0.8cqw;
+  box-shadow: inset 0 0 0 0.37cqw #e6b459, 0.32cqw 0.39cqw #36243499;
+  pointer-events: none;
+}
+#coach strong {
+  display: block;
+  font: 3.36cqw/0.93 Pixel;
+  color: #82303b;
+  margin-bottom: 0.4cqw;
+}
+#art.training .dot:disabled {
+  opacity: 1;
+  cursor: default;
+}
+#art.training #ambient {
+  display: none;
+}
+footer button.teach {
+  position: relative;
+  background: #ffcd57;
+  box-shadow: 0 0 0 0.38cqw #fff2ad, inset 0 -0.49cqw #da8a32;
+}
+footer button.teach:before {
+  content: '';
+  position: absolute;
+  bottom: calc(100% + 1.55cqw);
+  width: 5cqw;
+  height: 6cqw;
+  background: #ffda55;
+  clip-path: polygon(25% 0, 75% 0, 75% 52%, 100% 52%, 50% 100%, 0 52%, 25% 52%);
+  animation: ring 0.58s alternate infinite;
+}
+footer button.teach:after {
+  content: 'Tap here!';
+  position: absolute;
+  bottom: calc(100% + 8.8cqw);
+  white-space: nowrap;
+  font: 3.18cqw/1 Pixel;
+  color: #261c23;
+  background: #ffda55;
+  padding: 0.55cqw 1.4cqw 0.76cqw;
+  border: 0.29cqw solid #261c23;
+  border-radius: 0.59cqw;
+}
+#hot .dot.lit-spot,
+#hot .dot.lesson {
+  outline: 0.33cqw dashed #fffcce;
+  outline-offset: -0.35cqw;
+  background: #fff59027;
+  box-shadow: 0 0 0 0.26cqw #311d29;
+}
+#hot .dot[data-kind='clue'].lit-spot,
+#hot .dot.lesson {
+  outline-color: #fffaba;
+  box-shadow: 0 0 0 0.35cqw #8a491f, 0 0 1.6cqw #ffe55a;
+}
+#hot .pin:before {
+  position: absolute;
+  content: '';
+  top: var(--pin-y);
+  left: var(--pin-x);
+  transform: translate(-50%, -50%);
+  width: 1.85cqw;
+  aspect-ratio: 1;
+  box-sizing: border-box;
+  background: #69eeff;
+  border: 0.23cqw solid #322031;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 0.19cqw #edffff, 0 0.18cqw 0.2cqw #1a152596;
+  pointer-events: none;
+}
+#hot .pin[data-kind='clue']:before {
+  width: 5.5cqw;
+  border: none;
+  background: transparent
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4L41 22L61 25L46 39L50 59L32 49L14 59L18 39L3 25L23 22Z' fill='%23ffcb35' stroke='%23261926' stroke-linejoin='round' stroke-width='5'/%3E%3Cpath d='M32 12L39 26L53 28L43 37L45 51L32 44L19 51L21 37L11 28L25 26Z' fill='none' stroke='%23fff7af' stroke-width='3'/%3E%3C/svg%3E")
+    no-repeat center / contain;
+  box-shadow: none;
+  filter: drop-shadow(0 0.28cqw #281728) drop-shadow(0 0 0.42cqw #ffea78);
+  animation: twinkle 1.15s ease-in-out alternate infinite;
+}
+#hot .pin[data-kind='found']:before {
+  content: '✓';
+  display: grid;
+  place-items: center;
+  line-height: 1;
+  width: 3cqw;
+  font: bold 2.05cqw/1 system-ui;
+  background: #186453;
+  color: white;
+}
+@keyframes twinkle {
+  to {
+    transform: translate(-50%, -50%) scale(1.12) rotate(10deg);
+  }
+}
+#reading,
+#shred {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  background: #baf1f2;
+  color: #251927;
+  border: 0.29cqw solid #251927;
+  border-radius: 0.67cqw;
+  white-space: nowrap;
+  box-shadow: 0 0.24cqw #32202b;
+  font: 3cqw/1 Pixel;
+  padding: 0.6cqw 1.06cqw 0.76cqw;
+}
+#reading {
+  bottom: calc(100% + 1.6cqw);
+  left: calc(50% + var(--label-x));
+  max-width: 42cqw;
+  white-space: normal;
+  width: max-content;
+}
+.below #reading {
+  bottom: auto;
+  top: calc(100% + 1.6cqw);
+}
+#glass[data-kind='clue'] #reading {
+  background: #ffda58;
+}
+#glass[data-kind='found'] #reading {
+  background: #b2ebc6;
+}
+#glass[data-kind='clue'] #optics {
+  outline: 0.62cqw solid #fff679;
+  outline-offset: 0.33cqw;
+  filter: drop-shadow(0 0 1.25cqw #ffcb40);
+}
+#shred {
+  top: 51%;
+  background: #fff3c1;
+  color: #93283e;
+  transform: translate(-50%, -50%) rotate(-12deg);
+  padding: 0.54cqw 1.65cqw 0.66cqw;
+  font-size: 4.35cqw;
+  border: 0.29cqw dashed #a5582d;
+}
+#art.hq #banner {
+  top: 25%;
+}
+#hot .pin[data-key='tea'][data-kind='clue']:before {
+  width: 4cqw;
+}
+#coach {
+  pointer-events: auto;
+}
+footer #notes.teach:after {
+  content: 'New clue!';
+  right: -2.2cqw;
+}
+footer button:disabled {
+  opacity: 0.55;
+}
+.paper .new-note {
+  background: #ffe2a0;
+  border-radius: 0.55cqw;
+  padding: 0.7cqw 1cqw;
+}
+
+#art:not(.inspect) .dot.lit-spot {
+  cursor: pointer;
+}
+#art.inspect .dot:not(:disabled) {
+  cursor: pointer;
+}
+#tip {
+  z-index: 2;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "operation-noodle",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Three point-and-click spy mysteries for kids starring Catherine and Serena.",
+  "repository": "github:dills122/operation-noodle",
+  "homepage": "https://dills122.github.io/operation-noodle/",
+  "scripts": {
+    "build": "node build.cjs",
+    "check": "node --check build.cjs && npm run build && node check.cjs"
+  }
+}
