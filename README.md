@@ -1,10 +1,10 @@
 # Operation Noodle
 
-**[Play in your browser](https://dills122.github.io/operation-noodle/)** · [Download for offline play](https://github.com/dills122/operation-noodle/releases/latest/download/operation-noodle.html) · [Deployment status](https://github.com/dills122/operation-noodle/actions/workflows/pages.yml)
+**[Play in your browser](https://baby-grand-amusements.github.io/operation-noodle/)** · [Download for offline play](https://github.com/dills122/operation-noodle/releases/latest/download/operation-noodle.html) · [Deployment status](https://github.com/dills122/operation-noodle/actions/workflows/pages.yml)
 
 Catherine’s secret code name is Agent Noodle. Serena has only told six people.
 
-[![Catherine onstage at the Vienna Opera House with a worried fox and a very well-dressed pigeon](docs/vienna.png)](https://dills122.github.io/operation-noodle/)
+[![Catherine onstage at the Vienna Opera House with a worried fox and a very well-dressed pigeon](docs/vienna.png)](https://baby-grand-amusements.github.io/operation-noodle/)
 
 A point-and-click spy adventure for kids, inspired by the illustrated CD-ROM games of the school computer lab. Solve three cases in any order, collect passport stamps, and see how many times you can ring the bell before somebody complains.
 
